@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Movie Recommender (Demo)
 
 This is a **GitHub-ready** Movie Recommendation System project (demo).  
@@ -40,3 +41,4 @@ git push -u origin main
 Use your GitHub username and a Personal Access Token (PAT) when prompted for password.
 
 Enjoy the demo! 🎬
+
